@@ -30,7 +30,7 @@ miden-project.workspace = true
 miden-debug-types.workspace = true
 semver.workspace = true
 toml.workspace = true
-syn = { workspace = true, features = ["full"] }
+syn = { workspace = true, features = ["full", "visit-mut"] }
 heck.workspace = true
 miden-formatting.workspace = true
 midenc-frontend-wasm-metadata.workspace = true
